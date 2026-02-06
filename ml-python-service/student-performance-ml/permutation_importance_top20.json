@@ -1,0 +1,112 @@
+{
+  "method": "permutation_importance",
+  "scoring": "neg_mean_absolute_error",
+  "n_repeats": 15,
+  "metrics_on_test": {
+    "mae": 3.290187955504412,
+    "rmse": 4.063621537824783,
+    "r2": 0.1946851042674569
+  },
+  "top_features": [
+    {
+      "feature": "failures",
+      "importance_mean": 0.2813026467203669,
+      "importance_std": 0.0878216936059688
+    },
+    {
+      "feature": "absences",
+      "importance_mean": 0.12754002045774135,
+      "importance_std": 0.10477604427500183
+    },
+    {
+      "feature": "sex_M",
+      "importance_mean": 0.09483966244725707,
+      "importance_std": 0.03058224631731426
+    },
+    {
+      "feature": "Medu",
+      "importance_mean": 0.06644514767932416,
+      "importance_std": 0.03861925918807658
+    },
+    {
+      "feature": "romantic_yes",
+      "importance_mean": 0.063701380897583,
+      "importance_std": 0.03046876505461244
+    },
+    {
+      "feature": "goout",
+      "importance_mean": 0.057991305459658866,
+      "importance_std": 0.024645098009109932
+    },
+    {
+      "feature": "Mjob_health",
+      "importance_mean": 0.033457805907172906,
+      "importance_std": 0.014434503568482622
+    },
+    {
+      "feature": "schoolsup_yes",
+      "importance_mean": 0.032530494821634046,
+      "importance_std": 0.01682051388632319
+    },
+    {
+      "feature": "freetime",
+      "importance_mean": 0.025654008438818023,
+      "importance_std": 0.017713638492958476
+    },
+    {
+      "feature": "reason_reputation",
+      "importance_mean": 0.013694092827003868,
+      "importance_std": 0.014529034238583633
+    },
+    {
+      "feature": "Fjob_teacher",
+      "importance_mean": 0.012561181434599049,
+      "importance_std": 0.011281205225525254
+    },
+    {
+      "feature": "guardian_mother",
+      "importance_mean": 0.009432489451476449,
+      "importance_std": 0.006935589112657824
+    },
+    {
+      "feature": "age",
+      "importance_mean": 0.007624856156501044,
+      "importance_std": 0.023019844701177104
+    },
+    {
+      "feature": "guardian_other",
+      "importance_mean": 0.005127733026467288,
+      "importance_std": 0.014954442902540529
+    },
+    {
+      "feature": "Fedu",
+      "importance_mean": 0.0038270042194089213,
+      "importance_std": 0.025705599564908796
+    },
+    {
+      "feature": "activities_yes",
+      "importance_mean": 0.002422644163149782,
+      "importance_std": 0.013446552843461416
+    },
+    {
+      "feature": "Mjob_teacher",
+      "importance_mean": 0.0019303797468357272,
+      "importance_std": 0.006931482678166124
+    },
+    {
+      "feature": "famrel",
+      "importance_mean": 0.0014612581511312802,
+      "importance_std": 0.015551983728993466
+    },
+    {
+      "feature": "reason_other",
+      "importance_mean": 0.0012700421940931388,
+      "importance_std": 0.0041393867421920345
+    },
+    {
+      "feature": "address_U",
+      "importance_mean": 0.00019351745301078674,
+      "importance_std": 0.00972518667171011
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "overall": {
+    "mae": 3.290187955504412,
+    "rmse": 4.063621537824783,
+    "r2": 0.1946851042674569,
+    "n_test": 79
+  },
+  "fairness": {
+    "sex": [
+      {
+        "group": "M",
+        "count": 41,
+        "mae": 3.3168052475979306,
+        "rmse": 3.9870786332208974
+      },
+      {
+        "group": "F",
+        "count": 38,
+        "mae": 3.261469298245614,
+        "rmse": 4.144622207036397
+      }
+    ],
+    "address": [
+      {
+        "group": "U",
+        "count": 60,
+        "mae": 3.336830808080809,
+        "rmse": 4.192111227673559
+      },
+      {
+        "group": "R",
+        "count": 19,
+        "mae": 3.1428947368421056,
+        "rmse": 3.62811236624574
+      }
+    ],
+    "school": [
+      {
+        "group": "GP",
+        "count": 67,
+        "mae": 3.4842763455450023,
+        "rmse": 4.241247246737871
+      },
+      {
+        "group": "MS",
+        "count": 12,
+        "mae": 2.206527777777778,
+        "rmse": 2.876928922157819
+      }
+    ]
+  },
+  "notes": {
+    "definition": "Group-level error audit (MAE/RMSE) on holdout test set",
+    "leakage_control": "G1 and G2 excluded from features",
+    "random_state": 42
+  }
+}

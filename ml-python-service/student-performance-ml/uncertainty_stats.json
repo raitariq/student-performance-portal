@@ -1,0 +1,9 @@
+{
+  "method": "cv_residual_uncertainty",
+  "cv_folds": 5,
+  "rmse_cv": 4.0140524380793146,
+  "mae_cv": 3.0682964135021096,
+  "r2_cv": 0.23040461357666742,
+  "interval_note": "Approx 95% PI = pred \u00b1 1.96 * RMSE(CV)",
+  "random_state": 42
+}

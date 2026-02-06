@@ -1,0 +1,78 @@
+{
+  "cv_results": [
+    {
+      "model": "RandomForest",
+      "mae_mean": 2.8942278481012655,
+      "mae_std": 0.207434773040818,
+      "rmse_mean": 3.8285289143817094,
+      "rmse_std": 0.22828645639544562,
+      "r2_mean": 0.2892292043961125,
+      "r2_std": 0.04026893007763676
+    },
+    {
+      "model": "GradientBoosting",
+      "mae_mean": 3.0746103011899435,
+      "mae_std": 0.13678427766409046,
+      "rmse_mean": 3.9548200308500094,
+      "rmse_std": 0.13378102928758173,
+      "r2_mean": 0.2370228517474186,
+      "r2_std": 0.076189329007837
+    },
+    {
+      "model": "SVR",
+      "mae_mean": 3.3077407112038033,
+      "mae_std": 0.3522715772515353,
+      "rmse_mean": 4.434684269904269,
+      "rmse_std": 0.38679974346632123,
+      "r2_mean": 0.05121810967274776,
+      "r2_std": 0.02720769524689409
+    },
+    {
+      "model": "Ridge",
+      "mae_mean": 3.4025964562956004,
+      "mae_std": 0.04420083473251438,
+      "rmse_mean": 4.435531159095038,
+      "rmse_std": 0.14199249658144925,
+      "r2_mean": 0.03420420534142996,
+      "r2_std": 0.14516408106288237
+    },
+    {
+      "model": "LinearRegression",
+      "mae_mean": 3.4185459754806535,
+      "mae_std": 0.050144381096737245,
+      "rmse_mean": 4.45387423723523,
+      "rmse_std": 0.15059541018061537,
+      "r2_mean": 0.02559946404295279,
+      "r2_std": 0.15087058264381867
+    },
+    {
+      "model": "DecisionTree",
+      "mae_mean": 3.989873417721519,
+      "mae_std": 0.2530885961991126,
+      "rmse_mean": 5.386047668466988,
+      "rmse_std": 0.33087437914331025,
+      "r2_mean": -0.4185642647724774,
+      "r2_std": 0.20394200226299886
+    }
+  ],
+  "gridsearch_random_forest": {
+    "best_params": {
+      "max_depth": null,
+      "max_features": 0.5,
+      "min_samples_leaf": 2,
+      "min_samples_split": 5,
+      "n_estimators": 200
+    },
+    "cv_best_score_mae": 2.9583087283417635,
+    "holdout_metrics": {
+      "mae": 3.174950821681835,
+      "rmse": 3.8996016315475877,
+      "r2": 0.2583829392848367
+    }
+  },
+  "notes": {
+    "leakage_control": "G1 and G2 excluded from features",
+    "cv": "5-fold KFold shuffle=True",
+    "random_state": 42
+  }
+}

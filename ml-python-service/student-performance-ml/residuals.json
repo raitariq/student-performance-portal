@@ -1,0 +1,90 @@
+{
+  "definition": "residual = actual - predicted (test split)",
+  "n_test": 79,
+  "mean_residual": 0.21656885308784043,
+  "std_residual": 4.057846465127245,
+  "histogram": [
+    {
+      "bin": -19.0,
+      "count": 0
+    },
+    {
+      "bin": -17.0,
+      "count": 0
+    },
+    {
+      "bin": -15.0,
+      "count": 0
+    },
+    {
+      "bin": -13.0,
+      "count": 0
+    },
+    {
+      "bin": -11.0,
+      "count": 1
+    },
+    {
+      "bin": -9.0,
+      "count": 3
+    },
+    {
+      "bin": -7.0,
+      "count": 2
+    },
+    {
+      "bin": -5.0,
+      "count": 8
+    },
+    {
+      "bin": -3.0,
+      "count": 5
+    },
+    {
+      "bin": -1.0,
+      "count": 15
+    },
+    {
+      "bin": 1.0,
+      "count": 15
+    },
+    {
+      "bin": 3.0,
+      "count": 18
+    },
+    {
+      "bin": 5.0,
+      "count": 8
+    },
+    {
+      "bin": 7.0,
+      "count": 4
+    },
+    {
+      "bin": 9.0,
+      "count": 0
+    },
+    {
+      "bin": 11.0,
+      "count": 0
+    },
+    {
+      "bin": 13.0,
+      "count": 0
+    },
+    {
+      "bin": 15.0,
+      "count": 0
+    },
+    {
+      "bin": 17.0,
+      "count": 0
+    },
+    {
+      "bin": 19.0,
+      "count": 0
+    }
+  ],
+  "bin_width": 2,
+  "random_state": 42
+}

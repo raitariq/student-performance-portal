@@ -1,0 +1,342 @@
+{
+  "definition": "calibration scatter: predicted vs actual (test split)",
+  "random_state": 42,
+  "n_test": 79,
+  "metrics": {
+    "mae": 3.290187955504412,
+    "rmse": 4.063621537824783,
+    "r2": 0.1946851042674569
+  },
+  "axis": {
+    "min": 0,
+    "max": 20
+  },
+  "ideal_line": [
+    {
+      "x": 0,
+      "y": 0
+    },
+    {
+      "x": 20,
+      "y": 20
+    }
+  ],
+  "points": [
+    {
+      "actual": 10.0,
+      "predicted": 6.9775
+    },
+    {
+      "actual": 12.0,
+      "predicted": 9.4325
+    },
+    {
+      "actual": 5.0,
+      "predicted": 9.9275
+    },
+    {
+      "actual": 10.0,
+      "predicted": 11.17
+    },
+    {
+      "actual": 9.0,
+      "predicted": 9.44
+    },
+    {
+      "actual": 13.0,
+      "predicted": 8.7925
+    },
+    {
+      "actual": 18.0,
+      "predicted": 12.955
+    },
+    {
+      "actual": 6.0,
+      "predicted": 11.21931818181818
+    },
+    {
+      "actual": 0.0,
+      "predicted": 9.7225
+    },
+    {
+      "actual": 14.0,
+      "predicted": 11.75
+    },
+    {
+      "actual": 15.0,
+      "predicted": 12.26931818181818
+    },
+    {
+      "actual": 7.0,
+      "predicted": 12.275
+    },
+    {
+      "actual": 15.0,
+      "predicted": 10.0525
+    },
+    {
+      "actual": 10.0,
+      "predicted": 8.9525
+    },
+    {
+      "actual": 14.0,
+      "predicted": 10.97
+    },
+    {
+      "actual": 8.0,
+      "predicted": 11.1775
+    },
+    {
+      "actual": 8.0,
+      "predicted": 9.7825
+    },
+    {
+      "actual": 11.0,
+      "predicted": 9.4575
+    },
+    {
+      "actual": 15.0,
+      "predicted": 8.85
+    },
+    {
+      "actual": 0.0,
+      "predicted": 8.0775
+    },
+    {
+      "actual": 14.0,
+      "predicted": 12.2125
+    },
+    {
+      "actual": 16.0,
+      "predicted": 10.601666666666665
+    },
+    {
+      "actual": 16.0,
+      "predicted": 10.16
+    },
+    {
+      "actual": 6.0,
+      "predicted": 10.4125
+    },
+    {
+      "actual": 0.0,
+      "predicted": 11.47
+    },
+    {
+      "actual": 19.0,
+      "predicted": 11.815
+    },
+    {
+      "actual": 11.0,
+      "predicted": 10.945
+    },
+    {
+      "actual": 12.0,
+      "predicted": 10.40181818181818
+    },
+    {
+      "actual": 17.0,
+      "predicted": 9.995
+    },
+    {
+      "actual": 10.0,
+      "predicted": 12.895
+    },
+    {
+      "actual": 8.0,
+      "predicted": 9.33
+    },
+    {
+      "actual": 10.0,
+      "predicted": 10.2925
+    },
+    {
+      "actual": 15.0,
+      "predicted": 13.025
+    },
+    {
+      "actual": 13.0,
+      "predicted": 11.0525
+    },
+    {
+      "actual": 8.0,
+      "predicted": 9.4225
+    },
+    {
+      "actual": 5.0,
+      "predicted": 9.61
+    },
+    {
+      "actual": 0.0,
+      "predicted": 6.0675
+    },
+    {
+      "actual": 15.0,
+      "predicted": 11.3475
+    },
+    {
+      "actual": 14.0,
+      "predicted": 11.6225
+    },
+    {
+      "actual": 8.0,
+      "predicted": 9.1275
+    },
+    {
+      "actual": 5.0,
+      "predicted": 8.0075
+    },
+    {
+      "actual": 11.0,
+      "predicted": 9.944318181818181
+    },
+    {
+      "actual": 14.0,
+      "predicted": 11.48
+    },
+    {
+      "actual": 9.0,
+      "predicted": 8.12
+    },
+    {
+      "actual": 15.0,
+      "predicted": 10.865
+    },
+    {
+      "actual": 10.0,
+      "predicted": 11.1325
+    },
+    {
+      "actual": 11.0,
+      "predicted": 9.863484848484848
+    },
+    {
+      "actual": 13.0,
+      "predicted": 9.515
+    },
+    {
+      "actual": 13.0,
+      "predicted": 11.85
+    },
+    {
+      "actual": 16.0,
+      "predicted": 12.94
+    },
+    {
+      "actual": 13.0,
+      "predicted": 9.94
+    },
+    {
+      "actual": 15.0,
+      "predicted": 12.955
+    },
+    {
+      "actual": 12.0,
+      "predicted": 11.7775
+    },
+    {
+      "actual": 10.0,
+      "predicted": 11.3725
+    },
+    {
+      "actual": 6.0,
+      "predicted": 10.815
+    },
+    {
+      "actual": 12.0,
+      "predicted": 10.215
+    },
+    {
+      "actual": 11.0,
+      "predicted": 11.4125
+    },
+    {
+      "actual": 0.0,
+      "predicted": 9.344318181818181
+    },
+    {
+      "actual": 16.0,
+      "predicted": 12.1475
+    },
+    {
+      "actual": 17.0,
+      "predicted": 11.67
+    },
+    {
+      "actual": 14.0,
+      "predicted": 12.4425
+    },
+    {
+      "actual": 10.0,
+      "predicted": 11.64
+    },
+    {
+      "actual": 10.0,
+      "predicted": 7.4875
+    },
+    {
+      "actual": 6.0,
+      "predicted": 12.225
+    },
+    {
+      "actual": 9.0,
+      "predicted": 9.17
+    },
+    {
+      "actual": 17.0,
+      "predicted": 9.4775
+    },
+    {
+      "actual": 8.0,
+      "predicted": 9.435
+    },
+    {
+      "actual": 10.0,
+      "predicted": 9.6375
+    },
+    {
+      "actual": 9.0,
+      "predicted": 10.845
+    },
+    {
+      "actual": 15.0,
+      "predicted": 11.94
+    },
+    {
+      "actual": 6.0,
+      "predicted": 11.1525
+    },
+    {
+      "actual": 10.0,
+      "predicted": 10.069318181818181
+    },
+    {
+      "actual": 15.0,
+      "predicted": 12.3475
+    },
+    {
+      "actual": 19.0,
+      "predicted": 13.5375
+    },
+    {
+      "actual": 12.0,
+      "predicted": 8.545
+    },
+    {
+      "actual": 6.0,
+      "predicted": 11.4875
+    },
+    {
+      "actual": 9.0,
+      "predicted": 11.645
+    },
+    {
+      "actual": 15.0,
+      "predicted": 12.1475
+    },
+    {
+      "actual": 5.0,
+      "predicted": 8.235
+    }
+  ]
+}
